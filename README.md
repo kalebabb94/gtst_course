@@ -1,0 +1,1 @@
+This is note written while taking Geez Tech Security Training Course.
